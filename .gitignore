@@ -1,0 +1,83 @@
+# =====================================================
+# Python
+# =====================================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# =====================================================
+# IDE / Editor
+# =====================================================
+.vscode/
+.idea/
+
+# =====================================================
+# OS files
+# =====================================================
+.DS_Store
+Thumbs.db
+
+# =====================================================
+# Environment / Secrets
+# =====================================================
+.env
+.env.*
+!.env.example
+
+# =====================================================
+# Testing / Type-check / Lint caches
+# =====================================================
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+
+# =====================================================
+# Jupyter
+# =====================================================
+.ipynb_checkpoints/
+
+# =====================================================
+# Logs
+# =====================================================
+*.log
+logs/
+artifacts/logs/*
+!artifacts/logs/.gitkeep
+
+# =====================================================
+# Data (keep folders, ignore contents)
+# =====================================================
+data/raw/*
+data/interim/*
+data/processed/*
+data/external/*
+
+!data/raw/.gitkeep
+!data/interim/.gitkeep
+!data/processed/.gitkeep
+!data/external/.gitkeep
+
+# =====================================================
+# Model / Training / RAG artifacts
+# =====================================================
+artifacts/models/*
+artifacts/faiss/*
+artifacts/eval_reports/*
+
+!artifacts/models/.gitkeep
+!artifacts/faiss/.gitkeep
+!artifacts/eval_reports/.gitkeep

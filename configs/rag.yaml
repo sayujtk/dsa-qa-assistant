@@ -1,0 +1,32 @@
+# =====================================================
+# RAG configuration
+# =====================================================
+
+embeddings:
+  model_name: "sentence-transformers/all-MiniLM-L6-v2"
+  normalize_embeddings: true
+  batch_size: 64
+
+chunking:
+  chunk_size: 500
+  chunk_overlap: 50
+  separators:
+    - "\n\n"
+    - "\n"
+    - " "
+    - ""
+
+vectorstore:
+  provider: "faiss"
+  index_type: "IndexFlatIP"   # cosine-like when embeddings are normalized
+  index_dir: "artifacts/faiss/index"
+  metadata_dir: "artifacts/faiss/metadata"
+
+retrieval:
+  top_k: 5
+  fetch_k: 20
+  score_threshold: 0.2
+
+prompting:
+  max_context_chunks: 5
+  include_sources: true

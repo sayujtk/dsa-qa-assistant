@@ -1,0 +1,25 @@
+# =====================================================
+# Project paths configuration
+# =====================================================
+
+data:
+  raw_dir: "data/raw"
+  interim_dir: "data/interim"
+  processed_dir: "data/processed"
+  external_dir: "data/external"
+
+artifacts:
+  root_dir: "artifacts"
+  models_dir: "artifacts/models"
+  adapters_dir: "artifacts/models/adapters"
+  merged_dir: "artifacts/models/merged"
+  faiss_dir: "artifacts/faiss"
+  faiss_index_dir: "artifacts/faiss/index"
+  faiss_metadata_dir: "artifacts/faiss/metadata"
+  logs_dir: "artifacts/logs"
+  eval_reports_dir: "artifacts/eval_reports"
+  cache_dir: "artifacts/cache"
+
+api:
+  host: "0.0.0.0"
+  port: 8000

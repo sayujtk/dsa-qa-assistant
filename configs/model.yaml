@@ -1,0 +1,35 @@
+# =====================================================
+# Model + LoRA/QLoRA configuration
+# Version-controlled experiment config
+# =====================================================
+
+model:
+  name: "Qwen/Qwen2.5-1.5B-Instruct"
+  trust_remote_code: false
+
+quantization:
+  use_qlora: true
+  load_in_4bit: true
+  bnb_4bit_quant_type: "nf4"
+  bnb_4bit_use_double_quant: true
+  bnb_4bit_compute_dtype: "float16"
+
+lora:
+  use_lora: true
+  r: 16
+  alpha: 32
+  dropout: 0.05
+  bias: "none"
+  task_type: "CAUSAL_LM"
+  target_modules:
+    - "q_proj"
+    - "k_proj"
+    - "v_proj"
+    - "o_proj"
+    - "up_proj"
+    - "down_proj"
+    - "gate_proj"
+
+artifacts:
+  adapter_output_dir: "artifacts/models/adapters"
+  merged_model_dir: "artifacts/models/merged"
