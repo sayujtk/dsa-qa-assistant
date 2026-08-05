@@ -4,7 +4,7 @@ import json
 from pathlib import Path
 from typing import List
 
-from langchain.schema import Document
+from langchain_core.documents import Document
 
 from configs.config import settings
 from src.common.logging import get_logger

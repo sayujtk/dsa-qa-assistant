@@ -2,7 +2,7 @@ from __future__ import annotations
 
 from typing import List
 
-from langchain.schema import Document
+from langchain_core.documents import Document
 
 from configs.config import settings
 from src.common.logging import get_logger
@@ -55,7 +55,7 @@ def retrieve(query: str) -> List[Document]:
         return []
 
     retriever = get_retriever()
-    docs = retriever.get_relevant_documents(query)
+    docs = retriever.invoke(query)
 
     logger.info(f"Retrieved {len(docs)} documents for query.")
     return docs
